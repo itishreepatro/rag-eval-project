@@ -6,7 +6,7 @@ from deepeval import evaluate
 from deepeval.test_case import LLMTestCase
 from deepeval.metrics import ContextualRecallMetric, ContextualPrecisionMetric
 
-from src.retriever import build_retriever
+from src.reranker import RerankingRetriever
 
 load_dotenv()
 
@@ -22,7 +22,7 @@ with open(GOLDEN_PATH) as f:
 
 # 2. RUN THE RETRIEVER on each question to fill retrieval_context,
 #    then build one test case per golden.
-retriever = build_retriever()
+retriever = RerankingRetriever()
 
 test_cases = []
 
@@ -52,7 +52,7 @@ evaluate(
     test_cases=test_cases,
     metrics=metrics,
     hyperparameters={
-        "retriever": "base_k5",          # vs "reranked" when you swap it in
+        "retriever": "reranker",          # vs "reranked" when you swap it in
         "embedding_model": "text-embedding-3-small",
         "chunk_size": 1000,
         "chunk_overlap": 150,
