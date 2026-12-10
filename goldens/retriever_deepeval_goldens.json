@@ -1,0 +1,92 @@
+[
+  {
+    "id": "g001",
+    "query": "Why must testing verify exact user instruction adherence, ambiguity handling, and impact on user retention?",
+    "ideal_answer": "Testing must verify exact user instruction adherence, ambiguity handling, and impact on user retention because these factors ensure the model meets user expectations, provides clear communication, and maintains user satisfaction. Failure in these areas leads to unhappy users who may leave for competitors, directly affecting the product's success.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g002",
+    "query": "Define diff b/w app eval and model eval, incl. why app eval is emphasized in this course.",
+    "ideal_answer": "Application evaluation (app eval) assesses how well a language model performs within a specific use case or application, focusing on correctness, faithfulness, usability for beginners, speed, and safety. Model evaluation (model eval) examines the underlying model's capabilities and performance metrics more generally. This course emphasizes application evaluation because most real-world LLM evaluations (e.g., on YouTube) focus on practical application performance rather than just model metrics, making app eval more relevant for users.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g003",
+    "query": "Explain what LLMEvales are, their two types, and why Application Eval is prioritized.",
+    "ideal_answer": "LLMEvales are systematic and reliable methods to evaluate large language models (LLMs) or LLM-based applications against clear criteria. There are two types: Model Eval, which uses LLM benchmarks to assess the model itself, and Application Eval, which evaluates the performance of LLM applications. Application Eval is prioritized because, as an AI engineer, most of your time will be spent ensuring the deployed application works effectively in real-world scenarios.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g004",
+    "query": "How does adding 10% vision-based data affect model accuracy and calibration metrics evaluation?",
+    "ideal_answer": "Adding 10% vision-based data means models without vision capabilities will only score on the remaining 90% textual data, potentially lowering overall accuracy. Therefore, it's important to interpret results carefully. Additionally, calibration metrics involve measuring the root mean square difference between model confidence and correctness, highlighting the need to assess both accuracy and calibration when vision data is included.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g005",
+    "query": "If a novel LLM benchmark introduced unseen tasks and scoring, how would it reshape LLM evaluation standards?",
+    "ideal_answer": "Introducing unseen tasks and new scoring methods in a novel LLM benchmark would reshape evaluation standards by expanding the scope of what is tested and how performance is measured. It would provide fresh insights into LLM capabilities beyond existing benchmarks, potentially setting new criteria for task complexity, data diversity, and scoring rigor, thereby driving more comprehensive and standardized assessments.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g006",
+    "query": "What specific subject selection and source reliability criteria governed MMLU’s 14K question inclusion?",
+    "ideal_answer": "MMLU’s 14K questions were selected based on predefined subjects to ensure breadth of knowledge. Questions had to have four options, be connected to a specific field, and come from reliable sources such as exams, textbooks, or expert submissions. Initially, the criteria were not very strict, but source credibility was essential. For detailed methodology, the research paper provides more information.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g007",
+    "query": "Identify latency, retrieval, and integration bottlenecks causing failures in LLM-driven systems.",
+    "ideal_answer": "The three main failure points in LLM-based applications are latency, retrieval, and integration bottlenecks. Latency issues arise when the pipeline takes too long (e.g., 10 seconds per query), making the application unusable for users. Retrieval bottlenecks occur if the retriever is slow or inefficient, and integration problems happen when combining components leads to delays or errors. To address these, implement application-level evaluations that monitor latency and ensure it stays below a set threshold for deployability.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g008",
+    "query": "How to evaluate vendor agent SDKs like GitHub Copilot SDK during enterprise AI app design, considering product completion?",
+    "ideal_answer": "Evaluating vendor agent SDKs like GitHub Copilot SDK during enterprise AI app design is challenging before product completion. Since these SDKs are part of the design and development process, full evaluation is only feasible once the product is built. As a customer, you typically cannot fully assess the SDK upfront; instead, focus on building your product using these SDKs and then evaluate the final outcome.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g009",
+    "query": "Which benchmark, despite selection bias, best tests LLMs' knowledge, reasoning, and math capabilities?",
+    "ideal_answer": "The Humanities Last Exam benchmark, despite selection bias, is considered the most powerful test for evaluating LLMs' knowledge, reasoning, and mathematical capabilities.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g010",
+    "query": "Assess how Model evals quantify hallucination and safety to choose proprietary vs open-source LLM deployment.",
+    "ideal_answer": "Model evals quantify hallucination by measuring how often the LLM generates incorrect or fabricated information, and assess safety by evaluating vulnerability to jailbreaks and harmful outputs. These metrics help determine whether a proprietary LLM (like Claude), which may offer higher accuracy and safety but at a higher cost, or an open-source LLM (like DeepSeq), which might be cheaper but less reliable, is more suitable for deployment. Thus, model evals guide the decision to host your own model or use existing APIs based on performance, safety, and cost trade-offs.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g011",
+    "query": "Clarify rationale behind re-recording last week’s live session for improved content delivery.",
+    "ideal_answer": "The last week’s live session was re-recorded because the original explanation during the live class was not satisfactory. The instructor wanted to ensure the content is delivered well and clearly, so they decided to redo the session for better quality.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g012",
+    "query": "Analyze why custom evals favor model B over A despite A’s superior benchmark performance.",
+    "ideal_answer": "Custom evals favor model B over A because they assess the model's performance on specific application data and requirements, revealing that model B offers better value by saving money and reducing latency. In contrast, benchmarks only show generic capabilities where model A appears superior, but they do not reflect the practical suitability for the task at hand.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g013",
+    "query": "Evaluate cost-latency trade-offs between high-accuracy and efficient email urgency classification models.",
+    "ideal_answer": "Model B offers a better cost-latency trade-off for email urgency classification. While Model A is slightly more accurate (94% vs. 91%), Model B achieves comparable performance (around 87-88% urgency accuracy) with significantly lower latency (0.9s vs. 4.1s) and cost (under $0.21 per 1000 emails vs. $6). Thus, Model B provides efficient processing with minimal accuracy loss, making it the more practical choice.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g014",
+    "query": "If an agent fails in tool selection or error recovery, how might core RAG risk categories predict task failure?",
+    "ideal_answer": "If an agent fails in tool selection or error recovery, core RAG risk categories like context relevance and retrieval recall predict task failure because incorrect tools or inability to recover lead to irrelevant or incomplete outputs, reducing groundedness and faithfulness. This increases failure rates in task completion and undermines citation accuracy, highlighting the importance of correct tool use and effective error handling.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g015",
+    "query": "What evaluation strategy uses tests, multiple evals, and golden data sets for app correctness verification?",
+    "ideal_answer": "The evaluation strategy involves conducting multiple tests and evaluations, with the generation of golden data sets for most cases, to verify the application's correctness comprehensively.",
+    "source": "TODO-verify"
+  }
+]
