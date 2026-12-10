@@ -54,8 +54,8 @@ evaluate(
     hyperparameters={
         "retriever": "base_k5",          # vs "reranked" when you swap it in
         "embedding_model": "text-embedding-3-small",
-        "chunk_size": 750,
-        "chunk_overlap": 100,
+        "chunk_size": 1000,
+        "chunk_overlap": 150,
         "top_k": 5,
         "judge_model": JUDGE_MODEL,
         "golden_set": GOLDEN_PATH,
